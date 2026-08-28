@@ -1,0 +1,6 @@
+# Copy this file to application-local.properties and replace the placeholders.
+# application-local.properties is ignored by Git.
+spring.datasource.url=jdbc:postgresql://YOUR_HOST:5432/YOUR_DATABASE?sslmode=require
+spring.datasource.username=YOUR_USERNAME
+spring.datasource.password=YOUR_PASSWORD
+spring.datasource.driver-class-name=org.postgresql.Driver

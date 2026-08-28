@@ -1,0 +1,65 @@
+{
+  "info": {
+    "name": "Layered Architecture Demo",
+    "description": "Request sederhana untuk demo Product Controller-Service-Repository.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:1111/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "1111",
+          "path": ["products"]
+        }
+      }
+    },
+    {
+      "name": "Get Product By ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:1111/products/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "1111",
+          "path": ["products", "1"]
+        }
+      }
+    },
+    {
+      "name": "Add Product",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Keyboard\",\n  \"price\": 350000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:1111/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "1111",
+          "path": ["products"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+
+# Local database credentials must never be committed.
+src/main/resources/application-local.properties
