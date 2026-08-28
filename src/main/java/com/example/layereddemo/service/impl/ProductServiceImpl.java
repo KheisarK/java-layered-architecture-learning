@@ -1,6 +1,6 @@
 package com.example.layereddemo.service.impl;
 
-import com.example.layereddemo.dto.RequestProduct;
+import com.example.layereddemo.dto.ProductRequestDTO;
 import com.example.layereddemo.entity.Product;
 import com.example.layereddemo.repository.ProductRepository;
 import com.example.layereddemo.service.ProductService;
@@ -28,10 +28,10 @@ public class ProductServiceImpl implements ProductService {
     }
 
     @Override
-    public Product addProduct(RequestProduct requestProduct) {
+    public Product addProduct(ProductRequestDTO productRequestDTO) {
         Product product = Product.builder()
-                .name(requestProduct.getName())
-                .price(requestProduct.getPrice())
+                .name(productRequestDTO.getName())
+                .price(productRequestDTO.getPrice())
                 .build();
 
         return productRepository.save(product);

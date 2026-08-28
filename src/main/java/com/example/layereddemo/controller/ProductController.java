@@ -1,8 +1,9 @@
 package com.example.layereddemo.controller;
 
-import com.example.layereddemo.dto.RequestProduct;
+import com.example.layereddemo.dto.ProductRequestDTO;
 import com.example.layereddemo.entity.Product;
 import com.example.layereddemo.service.ProductService;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -37,7 +38,7 @@ public class ProductController {
 
     // Menerima JSON dari Postman lalu meneruskannya ke Service.
     @PostMapping
-    public Product addProduct(@RequestBody RequestProduct requestProduct) {
-        return productService.addProduct(requestProduct);
+    public Product addProduct(@Valid @RequestBody ProductRequestDTO productRequestDTO) {
+        return productService.addProduct(productRequestDTO);
     }
 }
